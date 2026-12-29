@@ -26,6 +26,7 @@ export function DentalPromoModal() {
       }, 700);
       return () => clearTimeout(timer);
     }
+    return undefined;
   }, [pathname]);
 
   useEffect(() => {

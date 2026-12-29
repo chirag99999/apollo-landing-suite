@@ -201,25 +201,18 @@ export type Doctor = {
 export const DOCTORS: Doctor[] = [
   // Cardiology
   {
+    name: "Dr. Soumya Shree Sagar Nayak",
+    speciality: "Cardiology",
+    qualification: "MBBS, MD, DM (Cardiology)",
+    days: "1st Sunday",
+    initials: "SN",
+  },
+  {
     name: "Dr. Gobinda Prasad Nayak",
     speciality: "Cardiology",
     qualification: "MBBS, MD, DM (Cardiology)",
     days: "1st & 3rd Tuesday",
     initials: "GN",
-  },
-  {
-    name: "Dr. Sushanta Kumar Pradhan",
-    speciality: "Cardiology",
-    qualification: "MBBS, MD, DM (Cardiology)",
-    days: "1st Thursday",
-    initials: "SP",
-  },
-  {
-    name: "Dr. Sanat Kumar Sahoo",
-    speciality: "Cardiology",
-    qualification: "MBBS, MD, DM (Cardiology)",
-    days: "2nd Thursday",
-    initials: "SS",
   },
   {
     name: "Dr. Bikram Keshari Mohapatra",
@@ -234,13 +227,6 @@ export const DOCTORS: Doctor[] = [
     qualification: "MBBS, MD, DM (Cardiology)",
     days: "2nd & 4th Sunday",
     initials: "RM",
-  },
-  {
-    name: "Dr. Jhulana Kumar Jena",
-    speciality: "Cardiology / CTVS",
-    qualification: "MBBS, MS, MCH (CTVS)",
-    days: "3rd Thursday",
-    initials: "JJ",
   },
   {
     name: "Dr. Priyabrata Sahu",
@@ -259,16 +245,16 @@ export const DOCTORS: Doctor[] = [
   {
     name: "Dr. Y. J. Reddy",
     speciality: "Cardiology",
-    qualification: "MBBS, MD",
+    qualification: "MBBS, MD, PGDCC",
     days: "4th Sunday, 5:00 PM – 7:00 PM",
     initials: "YR",
   },
   {
-    name: "Dr. Soumya Shree Sagar Nayak",
+    name: "Dr. Kumar Partha Goutam",
     speciality: "Cardiology",
-    qualification: "MBBS, MD, DM (Cardiology)",
-    days: "1st Sunday",
-    initials: "SN",
+    qualification: "MBBS, MD, DM",
+    days: "Every Thursday & Friday",
+    initials: "KG",
   },
   // Paediatric Cardiology
   {
@@ -278,70 +264,80 @@ export const DOCTORS: Doctor[] = [
     days: "2nd Saturday, 10:00 AM – 12:00 PM",
     initials: "SM",
   },
-  // General Physician
+  // Clinical Psychology
   {
-    name: "Dr. Motirmoy Giri",
-    speciality: "General Physician",
-    qualification: "MBBS, MD, FICM, PGDGM",
-    days: "Every Sunday, 1:00 PM – 2:00 PM",
-    initials: "MG",
+    name: "Dr. Nibedita Mohanty",
+    speciality: "Clinical Psychology",
+    qualification: "M.Phil",
+    days: "Every Month 2nd Monday, 9:00 AM – 2:00 PM",
+    initials: "NM",
   },
+  // Dental Care
   {
-    name: "Dr. Rajeeb Ku. Behera",
-    speciality: "General Physician",
-    qualification: "MBBS, MD",
-    days: "Monday to Friday, 8:00 AM – 10:00 AM",
-    initials: "RB",
-  },
-  {
-    name: "Dr. Siddhartha Shankar Acharya",
-    speciality: "General Physician",
-    qualification: "MBBS, DNB",
-    days: "Thursday – Saturday, 11:00 AM – 12:00 PM",
-    initials: "SA",
-  },
-  {
-    name: "Dr. Ommkar Mohapatra",
-    speciality: "General Physician",
-    qualification: "MBBS, MD",
-    days: "Every Day, 5:00 PM – 7:00 PM",
-    initials: "OM",
-  },
-  // Gynecology
-  {
-    name: "Prof. Dr. Babita Panda",
-    speciality: "Gynecology & Obstetrics",
-    qualification: "MBBS, MD, MF",
-    days: "4th Saturday, 9:00 AM – 1:00 PM",
-    initials: "BP",
-  },
-  {
-    name: "Dr. Pankajini Behera",
-    speciality: "Gynecology & Obstetrics",
-    qualification: "MBBS, MS",
-    days: "Every Day, 6:00 PM",
-    initials: "PB",
-  },
-  {
-    name: "Dr. Suman Sourav Patra",
-    speciality: "Gynecology & Obstetrics",
-    qualification: "MBBS, MS",
-    days: "Every Day, 9:00 AM",
-    initials: "SP",
-  },
-  {
-    name: "Dr. Satyananda Dagar",
-    speciality: "Gynecology & Obstetrics",
-    qualification: "MBBS, MS",
-    days: "Every Day, 9:00 AM",
+    name: "Dr. Supriya Das",
+    speciality: "Dental Care",
+    qualification: "B.D.S.",
+    days: "Every Day",
     initials: "SD",
   },
   {
-    name: "Dr. Sagar Parida",
-    speciality: "Gynecology & Obstetrics",
-    qualification: "MBBS, MS",
-    days: "Every Day, 9:00 AM",
-    initials: "SP",
+    name: "Dr. Prerna Muskara",
+    speciality: "Dental Care",
+    qualification: "B.D.S., M.D.S.",
+    days: "Every Day",
+    initials: "PM",
+  },
+  {
+    name: "Dr. Krishna Nanda",
+    speciality: "Dental Care",
+    qualification: "B.D.S., M.D.S.",
+    days: "Every Day",
+    initials: "KN",
+  },
+  {
+    name: "Dr. Madhusmita Parida",
+    speciality: "Dental Care",
+    qualification: "B.D.S.",
+    days: "Every Day",
+    initials: "MP",
+  },
+  // Dermatology
+  {
+    name: "Dr. P. C. Singh",
+    speciality: "Dermatology",
+    qualification: "MBBS, MD (Dermatology)",
+    days: "1st & 3rd Saturday, 5:00 PM – 7:00 PM",
+    initials: "PS",
+  },
+  // Endocrinology
+  {
+    name: "Dr. Dhiroj Kumar Panda",
+    speciality: "Endocrinology",
+    qualification: "MBBS, MD, F. Diabetology",
+    days: "3rd Friday, 3:00 PM – 5:00 PM",
+    initials: "DP",
+  },
+  {
+    name: "Dr. Pitambar Prusty",
+    speciality: "Endocrinology",
+    qualification: "MBBS, MD, DM",
+    days: "1st Sunday",
+    initials: "PP",
+  },
+  // ENT
+  {
+    name: "Dr. Rohit Agrawal",
+    speciality: "ENT",
+    qualification: "MBBS, MS (ENT)",
+    days: "1st & 3rd Sunday, 5:00 PM – 6:00 PM",
+    initials: "RA",
+  },
+  {
+    name: "Dr. Anil Kumar Dash",
+    speciality: "ENT",
+    qualification: "MBBS, MS (ENT)",
+    days: "Mon, Tue, Wed, 8:00 AM – 9:00 AM",
+    initials: "AD",
   },
   // Gastroenterology & Hepatology
   {
@@ -359,7 +355,7 @@ export const DOCTORS: Doctor[] = [
     initials: "DP",
   },
   {
-    name: "Dr. Dilip Mohanty",
+    name: "Dr. Dillip Mohanty",
     speciality: "Gastroenterology & Hepatology",
     qualification: "MBBS, MD, DM",
     days: "3rd Sunday, 12:00 PM – 2:00 PM",
@@ -373,11 +369,106 @@ export const DOCTORS: Doctor[] = [
     initials: "SB",
   },
   {
-    name: "Dr. Jayant Kumar Sahu",
+    name: "Dr. Jayanta Kumar Sahu",
     speciality: "Gastroenterology & Hepatology",
     qualification: "MBBS, MS",
     days: "Monday to Friday, 10:00 AM – 12:00 PM",
     initials: "JS",
+  },
+  {
+    name: "Dr. Biswojit Behera",
+    speciality: "Gastroenterology & Hepatology",
+    qualification: "MBBS, MD, DM",
+    days: "3rd Sunday",
+    initials: "BB",
+  },
+  // General Physician
+  {
+    name: "Dr. Motirmoy Giri",
+    speciality: "General Physician",
+    qualification: "MBBS, FICM, PGDGM",
+    days: "Every Sunday, 1:00 PM – 2:00 PM",
+    initials: "MG",
+  },
+  {
+    name: "Dr. Rajeeb Ku. Behera",
+    speciality: "General Physician",
+    qualification: "MBBS, MD",
+    days: "Monday to Friday, 8:00 AM – 10:00 AM",
+    initials: "RB",
+  },
+  {
+    name: "Dr. Subhajit Giri",
+    speciality: "General Physician",
+    qualification: "MBBS, MD",
+    days: "Every Day",
+    initials: "SG",
+  },
+  {
+    name: "Dr. Abhijit Tripathy",
+    speciality: "General Physician",
+    qualification: "MBBS, MD",
+    days: "Every Day",
+    initials: "AT",
+  },
+  // Gynecology & Obstetrics
+  {
+    name: "Prof. Dr. Babita Panda",
+    speciality: "Gynecology & Obstetrics",
+    qualification: "MBBS, MD, MF",
+    days: "4th Saturday, 9:00 AM – 1:00 PM",
+    initials: "BP",
+  },
+  {
+    name: "Dr. Satyananda Dagar",
+    speciality: "Gynecology & Obstetrics",
+    qualification: "MBBS, MD",
+    days: "Every Day, 9:00 AM",
+    initials: "SD",
+  },
+  {
+    name: "Dr. Sudeshna Nayak",
+    speciality: "Gynecology & Obstetrics",
+    qualification: "MBBS, DGO",
+    days: "Every Day",
+    initials: "SN",
+  },
+  {
+    name: "Dr. Meenakshi Acharya",
+    speciality: "Gynecology & Obstetrics",
+    qualification: "MBBS, MS",
+    days: "Every Day",
+    initials: "MA",
+  },
+  // Hematology
+  {
+    name: "Dr. Pritish Chandra Patra",
+    speciality: "Hematology",
+    qualification: "MBBS, MD, DM, PDCC",
+    days: "4th Thursday, 10:00 AM – 12:00 PM",
+    initials: "PP",
+  },
+  // Nephrology
+  {
+    name: "Dr. Alok Mohapatra",
+    speciality: "Nephrology",
+    qualification: "MBBS, MD, DM (Nephrology)",
+    days: "1st Sunday, 4:00 PM – 7:00 PM",
+    initials: "AM",
+  },
+  {
+    name: "Dr. Bibekananda Panda",
+    speciality: "Nephrology",
+    qualification: "MBBS, MD, DNB (Nephrology)",
+    days: "2nd Sunday, 10:00 AM – 3:00 PM",
+    initials: "BP",
+  },
+  {
+    name: "Dr. Naveen Kumar Medi",
+    speciality: "Nephrology",
+    qualification: "MBBS, MD, DM",
+    days: "Every Month Last Sunday",
+    initials: "NM",
   },
   // Neuro Medicine
   {
@@ -388,7 +479,7 @@ export const DOCTORS: Doctor[] = [
     initials: "AM",
   },
   {
-    name: "Dr. Shuhankar Mishra",
+    name: "Dr. Shubhankar Mishra",
     speciality: "Neuro Medicine",
     qualification: "MBBS, MD, DM (Neurology)",
     days: "1st & 3rd Sunday, 1:00 PM – 5:00 PM",
@@ -409,14 +500,14 @@ export const DOCTORS: Doctor[] = [
     initials: "SS",
   },
   {
-    name: "Dr. Shibani Rath",
+    name: "Dr. Shivani Rath",
     speciality: "Neuro Medicine",
     qualification: "MBBS, MD, DM (Neurology)",
     days: "3rd Saturday, 12:00 PM – 3:00 PM",
     initials: "SR",
   },
   {
-    name: "Dr. H.N. Praharaj",
+    name: "Dr. H. N. Praharaj",
     speciality: "Neuro Medicine",
     qualification: "MBBS, MD, DM (Neurology)",
     days: "4th Sunday, 10:00 AM – 1:00 PM",
@@ -445,24 +536,54 @@ export const DOCTORS: Doctor[] = [
     initials: "RB",
   },
   {
-    name: "Dr. Deepak Parida",
+    name: "Dr. Deepak Kumar Parida",
     speciality: "Neuro Surgery",
     qualification: "MBBS, MS, MCH (Neuro Surgery)",
     days: "4th Friday, 11:00 AM – 1:00 PM",
     initials: "DP",
   },
   {
-    name: "Dr. Bikash Ranjan Behera",
+    name: "Dr. Bikas Ranjan Behera",
     speciality: "Neuro Surgery",
     qualification: "MBBS, MS, MCH (Neuro Surgery)",
     days: "Every Month Last Monday, 1:00 PM – 3:00 PM",
     initials: "BB",
   },
+  // Ophthalmology
   {
-    name: "Dr. Manoj Majhi",
-    speciality: "Neuro Surgery",
-    qualification: "MBBS, DRNB (Neuro Surgery)",
-    days: "3rd Friday, 2:00 PM – 4:00 PM",
+    name: "Dr. Sanghamitra Dash",
+    speciality: "Ophthalmology",
+    qualification: "MBBS, MS",
+    days: "2nd Thursday, 11:00 AM – 2:00 PM",
+    initials: "SD",
+  },
+  // Oncology
+  {
+    name: "Dr. Ipsit Ilahi Das",
+    speciality: "Surgical Oncology",
+    qualification: "MBBS, MS, M.CH",
+    days: "1st Sunday, 7:00 AM – 8:00 AM",
+    initials: "ID",
+  },
+  {
+    name: "Dr. Ranajit Kar",
+    speciality: "Oncology",
+    qualification: "MBBS, MD",
+    days: "2nd & 3rd Sunday",
+    initials: "RK",
+  },
+  {
+    name: "Dr. Aditya Mishra",
+    speciality: "Medical Oncology",
+    qualification: "MBBS, MD",
+    days: "4th Friday, 11:00 AM – 12:00 PM",
+    initials: "AM",
+  },
+  {
+    name: "Dr. Mahesh Mohanty",
+    speciality: "Surgical Oncology",
+    qualification: "MBBS, MS, DrNB",
+    days: "4th Sunday, 2:00 PM – 3:00 PM",
     initials: "MM",
   },
   // Orthopedic
@@ -481,258 +602,13 @@ export const DOCTORS: Doctor[] = [
     initials: "VM",
   },
   {
-    name: "Dr. Gokul Ch. Chand",
+    name: "Prof. Dr. Sanjay Kumar Behera",
     speciality: "Orthopedic",
-    qualification: "MBBS, MS (Ortho)",
-    days: "Every Day, 11:00 AM – 12:00 PM",
-    initials: "GC",
-  },
-  {
-    name: "Dr. Pradeep Ku. Sahoo",
-    speciality: "Orthopedic",
-    qualification: "MBBS, MS (Ortho)",
-    days: "4th Sunday, 11:00 AM – 3:00 PM",
-    initials: "PS",
-  },
-  // Urology
-  {
-    name: "Dr. Pratik Sahoo",
-    speciality: "Urology",
-    qualification: "MBBS, MD, DNB (Urology)",
-    days: "1st Sunday, 10:00 AM – 1:00 PM",
-    initials: "PS",
-  },
-  {
-    name: "Dr. Sumanta Mishra",
-    speciality: "Urology",
-    qualification: "MBBS, MS, MCH, DNB (Urology)",
-    days: "2nd Sunday, 11:00 AM – 1:00 PM",
-    initials: "SM",
-  },
-  {
-    name: "Dr. Pranab Ku. Pattnaik",
-    speciality: "Urology",
-    qualification: "MBBS, MS, NICH",
-    days: "4th Saturday, 9:00 AM – 10:00 AM",
-    initials: "PP",
-  },
-  {
-    name: "Dr. Aditya Prasad Padhy",
-    speciality: "Urology",
-    qualification: "MBBS, MS, MCH (Urology)",
-    days: "3rd Sunday, 10:00 AM – 11:00 AM",
-    initials: "AP",
-  },
-  // Nephrology
-  {
-    name: "Dr. Alok Mohapatra",
-    speciality: "Nephrology",
-    qualification: "MBBS, MD, DM (Nephrology)",
-    days: "1st Sunday, 4:00 PM – 7:00 PM",
-    initials: "AM",
-  },
-  {
-    name: "Dr. Bibekananda Panda",
-    speciality: "Nephrology",
-    qualification: "MBBS, MD, DNB (Nephrology)",
-    days: "2nd Sunday, 10:00 AM – 3:00 PM",
-    initials: "BP",
-  },
-  {
-    name: "Dr. Judhajit Maity",
-    speciality: "Nephrology",
-    qualification: "MBBS, MD, DM (Nephrology)",
-    days: "4th Sunday, 10:00 AM – 12:00 PM",
-    initials: "JM",
-  },
-  {
-    name: "Dr. Ranjan Ku. Sahoo",
-    speciality: "Nephrology",
-    qualification: "MD, DM (Nephrology)",
-    days: "3rd Sunday, 8:00 AM – 10:00 AM",
-    initials: "RS",
-  },
-  // Oncology
-  {
-    name: "Dr. Ranjit Kar",
-    speciality: "Oncology",
-    qualification: "MBBS, MD, DNB, PDCR",
-    days: "2nd & 3rd Saturday, 7:00 AM – 11:00 AM",
-    initials: "RK",
-  },
-  {
-    name: "Dr. Ipsit Ilahi Das",
-    speciality: "Surgical Oncology",
-    qualification: "MS, M.CH",
-    days: "1st Sunday, 7:00 AM – 8:00 AM",
-    initials: "ID",
-  },
-  {
-    name: "Dr. Mahesh Mohanty",
-    speciality: "Surgical Oncology",
-    qualification: "MS, DRNB",
-    days: "4th Sunday, 2:00 PM – 3:00 PM",
-    initials: "MM",
-  },
-  {
-    name: "Dr. Aditya Mishra",
-    speciality: "Medical Oncology",
-    qualification: "DM (Medical Oncology)",
-    days: "4th Friday, 11:00 AM – 12:00 PM",
-    initials: "AM",
-  },
-  // ENT
-  {
-    name: "Dr. Rohit Agarwal",
-    speciality: "ENT",
-    qualification: "MBBS, MS (ENT)",
-    days: "1st & 3rd Sunday, 5:00 PM – 6:00 PM",
-    initials: "RA",
-  },
-  {
-    name: "Dr. Anil Kumar Dash",
-    speciality: "ENT",
-    qualification: "MBBS, MS (ENT)",
-    days: "Mon, Tue, Wed, 8:00 AM – 9:00 AM",
-    initials: "AD",
-  },
-  {
-    name: "Dr. Asutosh Dash",
-    speciality: "ENT",
-    qualification: "MBBS, MS (ENT)",
-    days: "2nd & 4th Tuesday",
-    initials: "AD",
-  },
-  // Endocrinology
-  {
-    name: "Dr. Dhiroj Kumar Panda",
-    speciality: "Endocrinology",
-    qualification: "MBBS, MD",
-    days: "3rd Friday, 3:00 PM – 5:00 PM",
-    initials: "DP",
-  },
-  {
-    name: "Dr. Bhabani Shankar Dhal",
-    speciality: "Endocrinology",
-    qualification: "MBBS, MD",
-    days: "4th Sunday, 1:00 PM – 2:00 PM",
-    initials: "BD",
-  },
-  // Dermatology
-  {
-    name: "Dr. P.C. Singh",
-    speciality: "Dermatology",
-    qualification: "MBBS, MD (Dermatology)",
-    days: "1st & 3rd Saturday, 5:00 PM – 7:00 PM",
-    initials: "PS",
-  },
-  // Dental Care
-  {
-    name: "Dr. Supriya Das",
-    speciality: "Dental Care",
-    qualification: "B.D.S.",
-    days: "Every Day",
-    initials: "SD",
-  },
-  {
-    name: "Dr. Prerna Muskara",
-    speciality: "Dental Care",
-    qualification: "B.D.S., M.D.S.",
-    days: "Call for availability",
-    initials: "PM",
-  },
-  // Surgery
-  {
-    name: "Dr. Tanmay Panda",
-    speciality: "General Surgery",
-    qualification: "MBBS, MS (Surgery)",
-    days: "2nd Sunday, 11:00 AM – 12:00 PM",
-    initials: "TP",
-  },
-  {
-    name: "Dr. Rama Krushna Sahoo",
-    speciality: "General Surgery",
-    qualification: "MBBS, MS (Surgery)",
-    days: "Every Day, 11:00 AM – 3:00 PM",
-    initials: "RS",
-  },
-  {
-    name: "Dr. Akshya Kumar Panda",
-    speciality: "General & Laparoscopic Surgery",
-    qualification: "MBBS, MS, FALS-H, FIAGES",
-    days: "Every Day, 11:00 AM – 3:00 PM",
-    initials: "AP",
-  },
-  // Pulmonary
-  {
-    name: "Dr. Utpal Kumar Nandy",
-    speciality: "Pulmonology",
-    qualification: "MBBS, MD, FCCS",
-    days: "2nd Wednesday, 11:00 AM – 1:00 PM",
-    initials: "UN",
-  },
-  // Rheumatology
-  {
-    name: "Dr. Debashish Maikap",
-    speciality: "Rheumatology",
-    qualification: "MBBS, MD",
-    days: "3rd Sunday, 9:00 AM – 1:00 PM",
-    initials: "DM",
-  },
-  // Psychiatry & Clinical Psychology
-  {
-    name: "Dr. Bijay Kumar Prusty",
-    speciality: "Psychiatry",
-    qualification: "MD (Psychiatry)",
-    days: "3rd Saturday, 11:00 AM – 12:00 PM",
-    initials: "BP",
-  },
-  {
-    name: "Dr. Snehanshu Dey",
-    speciality: "Psychiatry",
-    qualification: "MBBS, MD, DM",
-    days: "1st Sunday, 1:00 PM – 2:00 PM",
-    initials: "SD",
-  },
-  {
-    name: "Dr. Nibedita Mohanty",
-    speciality: "Clinical Psychology",
-    qualification: "MD",
-    days: "Every Month 2nd Monday, 9:00 AM – 2:00 PM",
-    initials: "NM",
-  },
-  // Ophthalmology
-  {
-    name: "Dr. Sanghamitra Das",
-    speciality: "Ophthalmology",
     qualification: "MBBS, MS",
-    days: "2nd Thursday, 11:00 AM – 2:00 PM",
-    initials: "SD",
+    days: "Every Tuesday & Saturday",
+    initials: "SB",
   },
-  // Hematology
-  {
-    name: "Dr. Pritish Chandra Patra",
-    speciality: "Hematology",
-    qualification: "MBBS, MD, DM, PDCC",
-    days: "4th Thursday, 10:00 AM – 12:00 PM",
-    initials: "PP",
-  },
-  // Audiology
-  {
-    name: "Dr. Debajit Ankit Barik",
-    speciality: "Audiology",
-    qualification: "ASLP(PG), Audiologist & Speech Pathologist",
-    days: "Every day",
-    initials: "DB",
-  },
-  // Radiology & Pathology
-  {
-    name: "Dr. Bibekanada Nayak",
-    speciality: "Radiology",
-    qualification: "MBBS, MD (Radiology)",
-    days: "Monday – Saturday, 11:00 AM – 3:00 PM",
-    initials: "BN",
-  },
+  // Pathology
   {
     name: "Dr. Himadri Sekhar Paul",
     speciality: "Pathology",
@@ -746,6 +622,14 @@ export const DOCTORS: Doctor[] = [
     qualification: "MBBS, MD (Pathology)",
     days: "Every Day",
     initials: "MP",
+  },
+  // Paediatrics
+  {
+    name: "Dr. Debasish Panda",
+    speciality: "Paediatrics",
+    qualification: "MBBS, MD",
+    days: "Every Day",
+    initials: "DP",
   },
   // Physiotherapy
   {
@@ -761,6 +645,117 @@ export const DOCTORS: Doctor[] = [
     qualification: "BPT, MPT",
     days: "Every Day",
     initials: "SP",
+  },
+  // Psychiatry
+  {
+    name: "Dr. Snehanshu Dey",
+    speciality: "Psychiatry",
+    qualification: "MBBS, MD",
+    days: "1st Sunday, 1:00 PM – 2:00 PM",
+    initials: "SD",
+  },
+  {
+    name: "Dr. Akash Kumar Nanda",
+    speciality: "Psychiatry",
+    qualification: "MBBS, MD",
+    days: "2nd & 4th Friday",
+    initials: "AN",
+  },
+  {
+    name: "Dr. Rashmita Behera",
+    speciality: "Psychiatry",
+    qualification: "MBBS, MD",
+    days: "Every Day",
+    initials: "RB",
+  },
+  // Pulmonology
+  {
+    name: "Dr. Utpal Kumar Nandy",
+    speciality: "Pulmonology",
+    qualification: "MBBS, MD, FCCS",
+    days: "2nd Wednesday, 11:00 AM – 1:00 PM",
+    initials: "UN",
+  },
+  // Radiology
+  {
+    name: "Dr. Bibekananda Nayak",
+    speciality: "Radiology",
+    qualification: "MBBS, MD (Radiology)",
+    days: "Monday – Saturday, 11:00 AM – 3:00 PM",
+    initials: "BN",
+  },
+  // Rheumatology
+  {
+    name: "Dr. Debasish Maikap",
+    speciality: "Rheumatology",
+    qualification: "MBBS, MD",
+    days: "3rd Sunday, 9:00 AM – 1:00 PM",
+    initials: "DM",
+  },
+  {
+    name: "Dr. Prativa Priyadarshini Sethi",
+    speciality: "Rheumatology",
+    qualification: "MBBS, MD, DM",
+    days: "4th Sunday",
+    initials: "PS",
+  },
+  // General Surgery
+  {
+    name: "Dr. Tanmay Panda",
+    speciality: "General Surgery",
+    qualification: "MBBS, MS (Surgery)",
+    days: "3rd Sunday",
+    initials: "TP",
+  },
+  {
+    name: "Dr. Rama Krushna Sahoo",
+    speciality: "General Surgery",
+    qualification: "MBBS, MS (Surgery)",
+    days: "Every Day, 11:00 AM – 3:00 PM",
+    initials: "RS",
+  },
+  {
+    name: "Dr. Akshaya Kumar Panda",
+    speciality: "General & Laparoscopic Surgery",
+    qualification: "MBBS, MS, FALS-H, FIAGES",
+    days: "Every Day, 11:00 AM – 3:00 PM",
+    initials: "AP",
+  },
+  // Urology
+  {
+    name: "Dr. Pratik Sahoo",
+    speciality: "Urology",
+    qualification: "MBBS, MS, DrNB",
+    days: "1st Sunday, 10:00 AM – 1:00 PM",
+    initials: "PS",
+  },
+  {
+    name: "Dr. Sumanta Mishra",
+    speciality: "Urology",
+    qualification: "MBBS, MS, MCH",
+    days: "2nd Sunday, 11:00 AM – 1:00 PM",
+    initials: "SM",
+  },
+  {
+    name: "Dr. Aditya Prasad Padhy",
+    speciality: "Urology",
+    qualification: "MBBS, MS, MCH (Urology)",
+    days: "3rd Sunday, 10:00 AM – 11:00 AM",
+    initials: "AP",
+  },
+  {
+    name: "Dr. Pranab Ku. Pattnaik",
+    speciality: "Urology",
+    qualification: "MBBS, MS, NICH",
+    days: "4th Saturday, 9:00 AM – 10:00 AM",
+    initials: "PP",
+  },
+  {
+    name: "Dr. Kamalakanta Beheruk",
+    speciality: "Urology",
+    qualification: "MBBS, MS, MCH",
+    days: "Every Day",
+    initials: "KB",
   },
 ];
 
@@ -805,23 +800,6 @@ export const PACKAGES: Package[] = [
       "CRP (C-Reactive Protein)",
       "Urine Routine Test",
       "Physician Consultation",
-    ],
-  },
-  {
-    name: "Health Check at Home",
-    price: "₹2,150",
-    tests: "10 Vital Health Panels",
-    for: "Convenient home sample screening",
-    includes: [
-      "Complete Blood Count (CBC)",
-      "ESR",
-      "Glucose Fasting",
-      "Glycosylated Hemoglobin (HbA1c)",
-      "Lipid Profile",
-      "Liver Function Test (LFT)",
-      "Kidney Function Test (KFT)",
-      "Urine R/E",
-      "Thyroid Profile (T3, T4, TSH)",
     ],
   },
   {

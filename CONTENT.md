@@ -97,129 +97,132 @@ Powered By:    Manorama Communication
 ## 👨‍⚕️ Verified Doctor Roster (50+ Specialists)
 
 ### Cardiology
+- **Dr. Soumya Shree Sagar Nayak** | MBBS, MD, DM (Cardiology) | 1st Sunday
 - **Dr. Gobinda Prasad Nayak** | MBBS, MD, DM (Cardiology) | 1st & 3rd Tuesday
-- **Dr. Sushanta Kumar Pradhan** | MBBS, MD, DM (Cardiology) | 1st Thursday
-- **Dr. Sanat Kumar Sahoo** | MBBS, MD, DM (Cardiology) | 2nd Thursday
 - **Dr. Bikram Keshari Mohapatra** | MBBS, MD, DM (Cardiology) | 2nd Saturday
 - **Dr. Ranjan Kumar Mohanty** | MBBS, MD, DM (Cardiology) | 2nd & 4th Sunday
-- **Dr. Jhulana Kumar Jena** | MBBS, MS, MCH (CTVS) | 3rd Thursday
 - **Dr. Priyabrata Sahu** | MBBS, MD, DM (Cardiology) | 3rd Saturday
 - **Dr. Jyotirmaya Sahoo** | MBBS, MD, DM (Cardiology) | 3rd Sunday
-- **Dr. Y. J. Reddy** | MBBS, MD | 4th Sunday, 5:00 PM – 7:00 PM
-- **Dr. Soumya Shree Sagar Nayak** | MBBS, MD, DM (Cardiology) | 1st Sunday
+- **Dr. Y. J. Reddy** | MBBS, MD, PGDCC | 4th Sunday, 5:00 PM – 7:00 PM
+- **Dr. Kumar Partha Goutam** | MBBS, MD, DM | Every Thursday & Friday
 
 ### Paediatric Cardiology
 - **Dr. Sandeep Mohanty** | MBBS, MD, DM | 2nd Saturday, 10:00 AM – 12:00 PM
 
-### General Physician
-- **Dr. Motirmoy Giri** | MBBS, MD, FICM, PGDGM | Every Sunday, 1:00 PM – 2:00 PM
-- **Dr. Rajeeb Ku. Behera** | MBBS, MD | Monday to Friday, 8:00 AM – 10:00 AM
-- **Dr. Siddhartha Shankar Acharya** | MBBS, DNB | Thursday – Saturday, 11:00 AM – 12:00 PM
-- **Dr. Ommkar Mohapatra** | MBBS, MD | Every Day, 5:00 PM – 7:00 PM
+### Clinical Psychology
+- **Dr. Nibedita Mohanty** | M.Phil | Every Month 2nd Monday, 9:00 AM – 2:00 PM
 
-### Gynecology & Obstetrics
-- **Prof. Dr. Babita Panda** | MBBS, MD, MF | 4th Saturday, 9:00 AM – 1:00 PM
-- **Dr. Pankajini Behera** | MBBS, MS | Every Day, 6:00 PM
-- **Dr. Suman Sourav Patra** | MBBS, MS | Every Day, 9:00 AM
-- **Dr. Satyananda Dagar** | MBBS, MS | Every Day, 9:00 AM
-- **Dr. Sagar Parida** | MBBS, MS | Every Day, 9:00 AM
+### Dental Care
+- **Dr. Supriya Das** | B.D.S. | Every Day
+- **Dr. Prerna Muskara** | B.D.S., M.D.S. | Every Day
+- **Dr. Krishna Nanda** | B.D.S., M.D.S. | Every Day
+- **Dr. Madhusmita Parida** | B.D.S. | Every Day
+
+### Dermatology
+- **Dr. P. C. Singh** | MBBS, MD (Dermatology) | 1st & 3rd Saturday, 5:00 PM – 7:00 PM
+
+### Endocrinology
+- **Dr. Dhiroj Kumar Panda** | MBBS, MD, F. Diabetology | 3rd Friday, 3:00 PM – 5:00 PM
+- **Dr. Pitambar Prusty** | MBBS, MD, DM | 1st Sunday
+
+### ENT
+- **Dr. Rohit Agrawal** | MBBS, MS (ENT) | 1st & 3rd Sunday, 5:00 PM – 6:00 PM
+- **Dr. Anil Kumar Dash** | MBBS, MS (ENT) | Mon, Tue, Wed, 8:00 AM – 9:00 AM
 
 ### Gastroenterology & Hepatology
 - **Dr. Sarojkanta Sahu** | MBBS, MD, DM | 1st Sunday, 10:00 AM – 12:00 PM
 - **Dr. Dibyalochan Praharaj** | MBBS, MD, DM | 2nd Tuesday, 8:00 AM – 10:00 AM
-- **Dr. Dilip Mohanty** | MBBS, MD, DM | 3rd Sunday, 12:00 PM – 2:00 PM
+- **Dr. Dillip Mohanty** | MBBS, MD, DM | 3rd Sunday, 12:00 PM – 2:00 PM
 - **Dr. Sambit Kumar Bhuyan** | MBBS, MD, DM | 4th Sunday, 9:00 AM – 1:00 PM
-- **Dr. Jayant Kumar Sahu** | MBBS, MS | Monday to Friday, 10:00 AM – 12:00 PM
+- **Dr. Jayanta Kumar Sahu** | MBBS, MS | Monday to Friday, 10:00 AM – 12:00 PM
+- **Dr. Biswojit Behera** | MBBS, MD, DM | 3rd Sunday
 
-### Neuro Medicine
-- **Dr. Ajit Prasad Mishra** | MBBS, MD, DM (Neurology) | 1st Saturday, 10:00 AM – 1:00 PM
-- **Dr. Shuhankar Mishra** | MBBS, MD, DM (Neurology) | 1st & 3rd Sunday, 1:00 PM – 5:00 PM
-- **Dr. Gurupada Das** | MBBS, MD, DM (Neurology) | 2nd Sunday, 11:00 AM – 2:00 PM
-- **Dr. Srikanta Ku. Sahoo** | MBBS, MD, DM (Neurology) | 3rd Saturday, 6:00 PM – 8:00 PM
-- **Dr. Shibani Rath** | MBBS, MD, DM (Neurology) | 3rd Saturday, 12:00 PM – 3:00 PM
-- **Dr. H.N. Praharaj** | MBBS, MD, DM (Neurology) | 4th Sunday, 10:00 AM – 1:00 PM
+### General Physician
+- **Dr. Motirmoy Giri** | MBBS, FICM, PGDGM | Every Sunday, 1:00 PM – 2:00 PM
+- **Dr. Rajeeb Ku. Behera** | MBBS, MD | Monday to Friday, 8:00 AM – 10:00 AM
+- **Dr. Subhajit Giri** | MBBS, MD | Every Day
+- **Dr. Abhijit Tripathy** | MBBS, MD | Every Day
 
-### Neuro Surgery
-- **Dr. Amit Kumar Chanduka** | MBBS, MS, MCH | 2nd Friday, 3:00 PM – 5:00 PM
-- **Dr. Atmaranjan Dash** | MBBS, MS, MCH | 2nd Sunday
-- **Dr. Ritesh Kumar Bhoot** | MBBS, MS, MCH | 2nd Monday, 3:00 PM – 4:00 PM
-- **Dr. Deepak Parida** | MBBS, MS, MCH | 4th Friday, 11:00 AM – 1:00 PM
-- **Dr. Bikash Ranjan Behera** | MBBS, MS, MCH | Last Monday of Month, 1:00 PM – 3:00 PM
-- **Dr. Manoj Majhi** | MBBS, DRNB | 3rd Friday, 2:00 PM – 4:00 PM
-
-### Orthopedic
-- **Dr. Radhakanta Pradhan** | MBBS, MS | Every Day
-- **Dr. Vaibhav Mohanty** | MBBS, MS | Every Friday, 11:00 AM – 2:00 PM
-- **Dr. Gokul Ch. Chand** | MBBS, MS | Every Day, 11:00 AM – 12:00 PM
-- **Dr. Pradeep Ku. Sahoo** | MBBS, MS | 4th Sunday, 11:00 AM – 3:00 PM
-
-### Urology
-- **Dr. Pratik Sahoo** | MBBS, MD, DNB (Urology) | 1st Sunday, 10:00 AM – 1:00 PM
-- **Dr. Sumanta Mishra** | MBBS, MS, MCH, DNB | 2nd Sunday, 11:00 AM – 1:00 PM
-- **Dr. Pranab Ku. Pattnaik** | MBBS, MS, NICH | 4th Saturday, 9:00 AM – 10:00 AM
-- **Dr. Aditya Prasad Padhy** | MBBS, MS, MCH | 3rd Sunday, 10:00 AM – 11:00 AM
-
-### Nephrology
-- **Dr. Alok Mohapatra** | MBBS, MD, DM | 1st Sunday, 4:00 PM – 7:00 PM
-- **Dr. Bibekananda Panda** | MBBS, MD, DNB | 2nd Sunday, 10:00 AM – 3:00 PM
-- **Dr. Judhajit Maity** | MBBS, MD, DM | 4th Sunday, 10:00 AM – 12:00 PM
-- **Dr. Ranjan Ku. Sahoo** | MD, DM | 3rd Sunday, 8:00 AM – 10:00 AM
-
-### Oncology
-- **Dr. Ranjit Kar** | MBBS, MD, DNB, PDCR | 2nd & 3rd Saturday, 7:00 AM – 11:00 AM
-- **Dr. Ipsit Ilahi Das** | MS, M.CH | 1st Sunday, 7:00 AM – 8:00 AM
-- **Dr. Mahesh Mohanty** | MS, DRNB | 4th Sunday, 2:00 PM – 3:00 PM
-- **Dr. Aditya Mishra** | Medical Oncology | 4th Friday, 11:00 AM – 12:00 PM
-
-### ENT
-- **Dr. Rohit Agarwal** | MBBS, MS | 1st & 3rd Sunday, 5:00 PM – 6:00 PM
-- **Dr. Anil Kumar Dash** | MBBS, MS | Mon, Tue, Wed, 8:00 AM – 9:00 AM
-- **Dr. Asutosh Dash** | MBBS, MS | 2nd & 4th Tuesday
-
-### Endocrinology
-- **Dr. Dhiroj Kumar Panda** | MBBS, MD | 3rd Friday, 3:00 PM – 5:00 PM
-- **Dr. Bhabani Shankar Dhal** | MBBS, MD | 4th Sunday, 1:00 PM – 2:00 PM
-
-### Dermatology
-- **Dr. P.C. Singh** | MBBS, MD | 1st & 3rd Saturday, 5:00 PM – 7:00 PM
-
-### Dental Care
-- **Dr. Supriya Das** | B.D.S. | Every Day
-- **Dr. Prerna Muskara** | B.D.S., M.D.S. | Call for availability
-
-### General & Laparoscopic Surgery
-- **Dr. Tanmay Panda** | MBBS, MS | 2nd Sunday, 11:00 AM – 12:00 PM
-- **Dr. Rama Krushna Sahoo** | MBBS, MS | Every Day, 11:00 AM – 3:00 PM
-- **Dr. Akshya Kumar Panda** | MBBS, MS, FALS-H, FIAGES | Every Day, 11:00 AM – 3:00 PM
-
-### Pulmonary
-- **Dr. Utpal Kumar Nandy** | MBBS, MD, FCCS | 2nd Wednesday, 11:00 AM – 1:00 PM
-
-### Rheumatology
-- **Dr. Debashish Maikap** | MBBS, MD | 3rd Sunday, 9:00 AM – 1:00 PM
-
-### Psychiatry & Psychology
-- **Dr. Bijay Kumar Prusty** | MD (Psychiatry) | 3rd Saturday, 11:00 AM – 12:00 PM
-- **Dr. Snehanshu Dey** | MBBS, MD, DM | 1st Sunday, 1:00 PM – 2:00 PM
-- **Dr. Nibedita Mohanty** | MD (Clinical Psychology) | 2nd Monday, 9:00 AM – 2:00 PM
-
-### Ophthalmology
-- **Dr. Sanghamitra Das** | MBBS, MS | 2nd Thursday, 11:00 AM – 2:00 PM
+### Gynecology & Obstetrics
+- **Prof. Dr. Babita Panda** | MBBS, MD, MF | 4th Saturday, 9:00 AM – 1:00 PM
+- **Dr. Satyananda Dagar** | MBBS, MD | Every Day, 9:00 AM
+- **Dr. Sudeshna Nayak** | MBBS, DGO | Every Day
+- **Dr. Meenakshi Acharya** | MBBS, MS | Every Day
 
 ### Hematology
 - **Dr. Pritish Chandra Patra** | MBBS, MD, DM, PDCC | 4th Thursday, 10:00 AM – 12:00 PM
 
-### Audiology
-- **Dr. Debajit Ankit Barik** | ASLP(PG), Audiologist & Speech Pathologist | Every day
+### Nephrology
+- **Dr. Alok Mohapatra** | MBBS, MD, DM (Nephrology) | 1st Sunday, 4:00 PM – 7:00 PM
+- **Dr. Bibekananda Panda** | MBBS, MD, DNB (Nephrology) | 2nd Sunday, 10:00 AM – 3:00 PM
+- **Dr. Naveen Kumar Medi** | MBBS, MD, DM | Every Month Last Sunday
 
-### Radiology & Pathology
-- **Dr. Bibekanada Nayak** | MBBS, MD (Radiology) | Monday – Saturday, 11:00 AM – 3:00 PM
+### Neuro Medicine
+- **Dr. Ajit Prasad Mishra** | MBBS, MD, DM (Neurology) | 1st Saturday, 10:00 AM – 1:00 PM
+- **Dr. Shubhankar Mishra** | MBBS, MD, DM (Neurology) | 1st & 3rd Sunday, 1:00 PM – 5:00 PM
+- **Dr. Gurupada Das** | MBBS, MD, DM (Neurology) | 2nd Sunday, 11:00 AM – 2:00 PM
+- **Dr. Srikanta Ku. Sahoo** | MBBS, MD, DM (Neurology) | 3rd Saturday, 6:00 PM – 8:00 PM
+- **Dr. Shivani Rath** | MBBS, MD, DM (Neurology) | 3rd Saturday, 12:00 PM – 3:00 PM
+- **Dr. H. N. Praharaj** | MBBS, MD, DM (Neurology) | 4th Sunday, 10:00 AM – 1:00 PM
+
+### Neuro Surgery
+- **Dr. Amit Kumar Chanduka** | MBBS, MS, MCH (Neuro Surgery) | 2nd Friday, 3:00 PM – 5:00 PM
+- **Dr. Atmaranjan Dash** | MBBS, MS, MCH (Neuro Surgery) | 2nd Sunday
+- **Dr. Ritesh Kumar Bhoot** | MBBS, MS, MCH (Neuro Surgery) | 2nd Monday, 3:00 PM – 4:00 PM
+- **Dr. Deepak Kumar Parida** | MBBS, MS, MCH (Neuro Surgery) | 4th Friday, 11:00 AM – 1:00 PM
+- **Dr. Bikas Ranjan Behera** | MBBS, MS, MCH (Neuro Surgery) | Every Month Last Monday, 1:00 PM – 3:00 PM
+
+### Ophthalmology
+- **Dr. Sanghamitra Dash** | MBBS, MS | 2nd Thursday, 11:00 AM – 2:00 PM
+
+### Oncology
+- **Dr. Ipsit Ilahi Das** | MBBS, MS, M.CH | 1st Sunday, 7:00 AM – 8:00 AM
+- **Dr. Ranajit Kar** | MBBS, MD | 2nd & 3rd Sunday
+- **Dr. Aditya Mishra** | MBBS, MD | 4th Friday, 11:00 AM – 12:00 PM
+- **Dr. Mahesh Mohanty** | MBBS, MS, DrNB | 4th Sunday, 2:00 PM – 3:00 PM
+
+### Orthopedic
+- **Dr. Radhakanta Pradhan** | MBBS, MS (Ortho) | Every Day
+- **Dr. Vaibhav Mohanty** | MBBS, MS (Ortho) | Every Friday, 11:00 AM – 2:00 PM
+- **Prof. Dr. Sanjay Kumar Behera** | MBBS, MS | Every Tuesday & Saturday
+
+### Pathology
 - **Dr. Himadri Sekhar Paul** | MBBS, MD (Pathology) | Every Day
 - **Dr. Manisha Parida** | MBBS, MD (Pathology) | Every Day
+
+### Paediatrics
+- **Dr. Debasish Panda** | MBBS, MD | Every Day
 
 ### Physiotherapy
 - **Dr. Ipsita Pradhan** | BPT, MPT | Every Day
 - **Dr. Sanghamitra Pradhan** | BPT, MPT | Every Day
+
+### Psychiatry
+- **Dr. Snehanshu Dey** | MBBS, MD | 1st Sunday, 1:00 PM – 2:00 PM
+- **Dr. Akash Kumar Nanda** | MBBS, MD | 2nd & 4th Friday
+- **Dr. Rashmita Behera** | MBBS, MD | Every Day
+
+### Pulmonology
+- **Dr. Utpal Kumar Nandy** | MBBS, MD, FCCS | 2nd Wednesday, 11:00 AM – 1:00 PM
+
+### Radiology
+- **Dr. Bibekananda Nayak** | MBBS, MD (Radiology) | Monday – Saturday, 11:00 AM – 3:00 PM
+
+### Rheumatology
+- **Dr. Debasish Maikap** | MBBS, MD | 3rd Sunday, 9:00 AM – 1:00 PM
+- **Dr. Prativa Priyadarshini Sethi** | MBBS, MD, DM | 4th Sunday
+
+### General Surgery
+- **Dr. Tanmay Panda** | MBBS, MS (Surgery) | 3rd Sunday
+- **Dr. Rama Krushna Sahoo** | MBBS, MS (Surgery) | Every Day, 11:00 AM – 3:00 PM
+- **Dr. Akshaya Kumar Panda** | MBBS, MS, FALS-H, FIAGES | Every Day, 11:00 AM – 3:00 PM
+
+### Urology
+- **Dr. Pratik Sahoo** | MBBS, MS, DrNB | 1st Sunday, 10:00 AM – 1:00 PM
+- **Dr. Sumanta Mishra** | MBBS, MS, MCH | 2nd Sunday, 11:00 AM – 1:00 PM
+- **Dr. Aditya Prasad Padhy** | MBBS, MS, MCH (Urology) | 3rd Sunday, 10:00 AM – 11:00 AM
+- **Dr. Pranab Ku. Pattnaik** | MBBS, MS, NICH | 4th Saturday, 9:00 AM – 10:00 AM
+- **Dr. Kamalakanta Beheruk** | MBBS, MS, MCH | Every Day
 
 ---
 
@@ -227,16 +230,15 @@ Powered By:    Manorama Communication
 
 1. **General Health Check (₹1,400):** CBC, ESR, Glucose Fasting & PPBS, Cholesterol, Blood Grouping & Rh Typing, ECG, Chest X-Ray (Film with Report), Physician Consultation, Dental Consultation.
 2. **Fever Profile (₹1,500):** CBC, Malaria Parasite (MP), Widal Test, Dengue Test (NS1, IgG, IgM), CRP, Urine Routine, Physician Consultation.
-3. **Health Check at Home (₹2,150):** CBC, ESR, Fasting Glucose, HbA1c, Lipid Profile, LFT, KFT, Urine R/E, Thyroid Profile (T3, T4, TSH).
-4. **Senior Citizen Health Check (₹2,500):** CBC, Glucose Fasting & PPBS, Cholesterol, LFT, KFT, PSA (Men) / PAP Smear (Women), Physician Consultation, Dental Consultation.
-5. **Pre Marriage Profile (₹3,100):** CBC, Hemoglobin Electrophoresis (HPLC), Fasting Glucose, Blood Grouping & Rh Type, HbA1c, TSH, Serology (HIV, HBsAg, HCV, VDRL), Gynaecologist / Physician Consultation, Dental Consultation.
-6. **Nephro Profile (₹3,200):** CBC, Glucose Fasting & PPBS, HbA1c, KFT, Serum Calcium & Phosphorus, Urine Routine, Ultrasound Whole Abdomen, Nephrology clinical review.
-7. **Exclusive Health Check (₹3,900):** CBC & ESR, Lipid Profile & Cholesterol, HbA1c, LFT & KFT, Thyroid Profile, TMT, ECG, Chest X-Ray, Ultrasound Whole Abdomen.
-8. **PCOD Profile (₹4,500):** LH / FSH Ratio, Prolactin, TSH, Testosterone Total, Beta hCG, Estradiol (E2), Fasting Blood Sugar, AMH.
-9. **Well Women Health Check (₹4,500):** CBC & ESR, Blood Grouping & Rh Type, Fasting Glucose, USG Whole Abdomen, Mammography Both Breasts, Iron Profile, Urine Routine, Thyroid Profile, PAP Smear, Gynaecologist Consultation.
-10. **Master Health Check (₹5,900 - Recommended):** CBC, Fasting Glucose & PPBS, HbA1c, Blood Grouping, Lipid Profile, LFT, KFT, Vitamin D3, Vitamin B12, Thyroid Profile, Urine & Stool Routine, Chest X-Ray, ECG, USG Whole Abdomen, Physician & Dental Consultations.
-11. **Heart Check (₹7,200):** Complete Master Health Check Panel, Troponin-T, 2D Echocardiography, TMT, Cardiologist Consultation, Dental Consultation.
-12. **Whole Body Health Check (₹7,600):** Complete Master Health Check Panel, Serum Calcium & Phosphorus, Serology (HIV, HBsAg, HCV), 2D Echocardiography / TMT, USG Whole Abdomen & Chest X-Ray, Specialist Physician Consultation.
+3. **Senior Citizen Health Check (₹2,500):** CBC, Glucose Fasting & PPBS, Cholesterol, LFT, KFT, PSA (Men) / PAP Smear (Women), Physician Consultation, Dental Consultation.
+4. **Pre Marriage Profile (₹3,100):** CBC, Hemoglobin Electrophoresis (HPLC), Fasting Glucose, Blood Grouping & Rh Type, HbA1c, TSH, Serology (HIV, HBsAg, HCV, VDRL), Gynaecologist / Physician Consultation, Dental Consultation.
+5. **Nephro Profile (₹3,200):** CBC, Glucose Fasting & PPBS, HbA1c, KFT, Serum Calcium & Phosphorus, Urine Routine, Ultrasound Whole Abdomen, Nephrology clinical review.
+6. **Exclusive Health Check (₹3,900):** CBC & ESR, Lipid Profile & Cholesterol, HbA1c, LFT & KFT, Thyroid Profile, TMT, ECG, Chest X-Ray, Ultrasound Whole Abdomen.
+7. **PCOD Profile (₹4,500):** LH / FSH Ratio, Prolactin, TSH, Testosterone Total, Beta hCG, Estradiol (E2), Fasting Blood Sugar, AMH.
+8. **Well Women Health Check (₹4,500):** CBC & ESR, Blood Grouping & Rh Type, Fasting Glucose, USG Whole Abdomen, Mammography Both Breasts, Iron Profile, Urine Routine, Thyroid Profile, PAP Smear, Gynaecologist Consultation.
+9. **Master Health Check (₹5,900 - Recommended):** CBC, Fasting Glucose & PPBS, HbA1c, Blood Grouping, Lipid Profile, LFT, KFT, Vitamin D3, Vitamin B12, Thyroid Profile, Urine & Stool Routine, Chest X-Ray, ECG, USG Whole Abdomen, Physician & Dental Consultations.
+10. **Heart Check (₹7,200):** Complete Master Health Check Panel, Troponin-T, 2D Echocardiography, TMT, Cardiologist Consultation, Dental Consultation.
+11. **Whole Body Health Check (₹7,600):** Complete Master Health Check Panel, Serum Calcium & Phosphorus, Serology (HIV, HBsAg, HCV), 2D Echocardiography / TMT, USG Whole Abdomen & Chest X-Ray, Specialist Physician Consultation.
 
 ### Apollo ProHealth Specialty Packages
 - Apollo Pro Health Lite — ₹4,499
