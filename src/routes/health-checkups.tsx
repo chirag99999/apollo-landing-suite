@@ -84,6 +84,38 @@ function CheckupsPage() {
         </div>
       </section>
 
+      {/* Apollo ProHealth Packages Section */}
+      <section className="section bg-surface border-b">
+        <div className="container-x">
+          <Reveal className="max-w-2xl">
+            <Badge className="bg-primary text-primary-foreground mb-3">Apollo ProHealth</Badge>
+            <h2 className="text-3xl font-bold lg:text-4xl">ProHealth Specialty Health Packages</h2>
+            <p className="mt-3 text-muted-foreground text-sm">
+              Advanced risk-stratified screening powered by Apollo's national clinical protocols for chronic,
+              cardiac, cancer, and age-specific evaluations.
+            </p>
+          </Reveal>
+
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {PROHEALTH_PACKAGES.map((item, idx) => (
+              <Reveal key={item.name} delay={(idx % 3) * 60}>
+                <Card className="hover-lift h-full border-border/80 bg-background">
+                  <CardContent className="p-5 flex items-center justify-between">
+                    <div>
+                      <h4 className="font-semibold text-sm">{item.name}</h4>
+                      <p className="font-display font-bold text-primary mt-1 text-base">{item.price}</p>
+                    </div>
+                    <Button asChild size="sm" variant="outline">
+                      <Link to="/contact">Enquire</Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Primary Packages Grid */}
       <section className="section">
         <div className="container-x">
@@ -149,40 +181,8 @@ function CheckupsPage() {
         </div>
       </section>
 
-      {/* Apollo ProHealth Packages Section */}
-      <section className="section bg-surface border-y">
-        <div className="container-x">
-          <Reveal className="max-w-2xl">
-            <Badge className="bg-primary text-primary-foreground mb-3">Apollo ProHealth</Badge>
-            <h2 className="text-3xl font-bold lg:text-4xl">ProHealth Specialty Health Packages</h2>
-            <p className="mt-3 text-muted-foreground text-sm">
-              Advanced risk-stratified screening powered by Apollo's national clinical protocols for chronic,
-              cardiac, cancer, and age-specific evaluations.
-            </p>
-          </Reveal>
-
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {PROHEALTH_PACKAGES.map((item, idx) => (
-              <Reveal key={item.name} delay={(idx % 3) * 60}>
-                <Card className="hover-lift h-full border-border/80 bg-background">
-                  <CardContent className="p-5 flex items-center justify-between">
-                    <div>
-                      <h4 className="font-semibold text-sm">{item.name}</h4>
-                      <p className="font-display font-bold text-primary mt-1 text-base">{item.price}</p>
-                    </div>
-                    <Button asChild size="sm" variant="outline">
-                      <Link to="/contact">Enquire</Link>
-                    </Button>
-                  </CardContent>
-                </Card>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Preparation guidelines */}
-      <section className="section bg-background">
+      <section className="section bg-background border-t">
         <div className="container-x max-w-3xl">
           <Reveal>
             <p className="text-primary text-xs font-semibold tracking-[0.28em] uppercase">Guidelines</p>
